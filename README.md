@@ -79,7 +79,6 @@ streamlit run .\src\app.py
 
 The sidebar includes buttons to `Fetch Data`, `Prepare Features`, `Train Model`, and `Generate Predictions` — each button runs the corresponding script and updates the CSV outputs used by the visualizations. Use the view options to toggle moving averages and volume, and to select how many rows to display.
 
-If you'd like, I can also wire up a CI workflow to run the pipeline automatically or create a small Dockerfile for easy deployment.
 
 ### PowerBI Dashboard Guidance
 
@@ -92,9 +91,5 @@ If you'd like, I can also wire up a CI workflow to run the pipeline automaticall
   - Slicers: Date range, `Pred_Class` (Up/Down) to filter visuals interactively.
 - Refresh: To refresh data, re-run the pipeline scripts, then in PowerBI use "Refresh" to pull the updated CSVs.
 
-### Extending the project
-- Add more features (momentum, RSI, MACD, external macro features).
-- Explore alternative models or a time-series forecasting approach (ARIMA, Prophet).
-- Add unit tests and a CI workflow to validate reproducibility.
+ 
 
-If you'd like, I can commit these files, add a small unit test, or wire up a simple PowerBI template example. Tell me what you'd like next.
